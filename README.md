@@ -3,7 +3,9 @@
 </p>
 
 <h1 align="center">👋 Hey, I'm Philipp!</h1>
-<h3 align="center">CS Student | Systems Programming Enthusiast | Hobby Photographer</h3>
+<h3 align="center">
+  CS Student | Systems Programming Enthusiast | Hobby Photographer
+</h3>
 
 I'm a computer science student from Germany, currently pursuing my master's
 degree. I enjoy deep dives into topics such as assembly and instruction set
@@ -14,27 +16,12 @@ of the world around me.
 
 ## What I'm Working On
 
-### Software Pathtracer & Rasterizer
+I can almost guarantee you I'm working on something – but I don't have anything
+major to show right now. 😄
 
-<table>
-  <tr>
-    <td valign="middle" width="55%">
-      <p>
-        Following the book <a href="https://gabrielgambetta.com/computer-graphics-from-scratch/">Computer Graphics from Scratch</a>,
-        I'm building a pathtracer and rasterizer from scratch to learn the
-        fundamentals of computer graphics. Implementing everything in software,
-        from ray intersection and shading to the rasterization pipeline, allows
-        me to gain a much deeper understanding of what actually happens between
-        a scene description and the final pixels shown on a monitor.
-      </p>
-    </td>
-    <td valign="middle" width="45%">
-      <img src="resources/pathtracer.png" alt="Pathtracer Render" width="100%">
-    </td>
-  </tr>
-</table>
-
-If you'd like to find out more, check out [the
+In my last project, I explored the fundamentals of computer graphics,
+specifically by implementing a software pathtracer. If you'd like to find out
+more, check out [the
 repository](https://github.com/Piwimau/computer-graphics-from-scratch).
 
 ## What's Next
@@ -60,12 +47,10 @@ skills.
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Haskell](https://img.shields.io/badge/Haskell-5D4F85?style=for-the-badge&logo=haskell&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white)
 
 ### Frameworks & Libraries
@@ -111,8 +96,12 @@ Always happy to chat about systems programming, photography, or anything in
 between! 😉
 
 <a href="https://www.instagram.com/piwimau">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+  <img
+    src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"
+    alt="Instagram">
 </a>
 <a href="https://www.github.com/piwimau">
-  <img src="https://img.shields.io/badge/GitHub-30363D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  <img
+    src="https://img.shields.io/badge/GitHub-30363D?style=for-the-badge&logo=github&logoColor=white"
+    alt="GitHub">
 </a>
