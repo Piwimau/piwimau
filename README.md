@@ -21,8 +21,7 @@ major to show right now. 😄
 
 In my last project, I explored the fundamentals of computer graphics,
 specifically by implementing a software pathtracer. If you'd like to find out
-more, check out [the
-repository](https://github.com/Piwimau/computer-graphics-from-scratch).
+more, check out [the repository](https://github.com/Piwimau/cgx).
 
 ## What's Next
 
